@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymongo
+python-dotenv
+requests
+beautifulsoup4
+lxml
+scikit-learn
+nltk
+numpy
